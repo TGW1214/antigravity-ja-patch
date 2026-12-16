@@ -1,0 +1,6 @@
+# 解析用の作業コピー（Antigravity 本体のファイルを含むため、リポジトリには入れない）
+work/
+
+# 適用時に Antigravity 側へ作られるファイル（念のため）
+app.asar*
+*.ja-original
